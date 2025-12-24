@@ -1,0 +1,227 @@
+    /* ===== RESET ===== */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: #f4f7fb;
+        color: #333;
+    }
+
+    header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 20px;
+        background-color: #0f4c81;
+
+    }
+
+    .logo h1 {
+        color: white;
+    }
+
+
+    header ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 100px;
+        list-style: none;
+        color: white;
+        font-weight: bolder;
+        font-size: 18px;
+    }
+
+    header ul li a {
+        color: white;
+        text-decoration: none;
+    }
+
+    header ul li:hover {
+        cursor: pointer;
+        color: wheat;
+    }
+
+    @media (max-width:576px) {
+
+        header ul {
+            gap: 10px;
+        }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+        background: linear-gradient(120deg, #0f4c81, #1b9aaa);
+        color: white;
+        padding: 60px 20px;
+        text-align: center;
+        animation: fadeIn 1.5s ease;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        max-width: 600px;
+        margin: auto;
+        line-height: 1.6;
+    }
+
+    .hero-images {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+
+    .hero-images img {
+        width: 200px;
+        border-radius: 12px;
+        transition: transform 0.4s;
+    }
+
+    .hero-images img:hover {
+        transform: scale(1.1);
+    }
+
+    /* ===== DOCUMENTS ===== */
+    .documents {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .documents h2 {
+        margin-bottom: 40px;
+    }
+
+    .cards {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        width: 250px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+    }
+
+    /* ===== FLIGHTS ===== */
+    .flights {
+        background: white;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    table {
+        width: 90%;
+        margin: auto;
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background: #0f4c81;
+        color: white;
+    }
+
+    /* ===== FOOD ===== */
+    .food {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .food-items {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .food-box {
+        background: #1b9aaa;
+        color: white;
+        padding: 25px;
+        width: 180px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+    .food-box:hover {
+        background: #0f4c81;
+        transform: scale(1.05);
+    }
+
+    /* ===== BOOKING ===== */
+    .booking {
+        background: linear-gradient(120deg, #1b9aaa, #0f4c81);
+        padding: 60px 20px;
+        color: white;
+        text-align: center;
+    }
+
+    .booking form {
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .booking input,
+    .booking button {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: none;
+    }
+
+    .booking button {
+        background: white;
+        color: #0f4c81;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+        background: #0f4c81;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* ===== ANIMATION ===== */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
